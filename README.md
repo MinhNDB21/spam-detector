@@ -19,7 +19,6 @@ Dự án sử dụng **Machine Learning (Naive Bayes + TF-IDF)** để phát hi�
 - Python 3.7 trở lên
 
 ### Bước 1: Clone repository
-```bash
 git clone https://github.com/MinhNDB21/spam-detector.git
 cd spam-detector
 ### Bước 2:Cài đặt thư viên
